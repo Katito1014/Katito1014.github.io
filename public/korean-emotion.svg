@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" font-family="Arial,sans-serif" text-anchor="middle">
+  <title>Korean emotion recognition pipeline</title>
+  <rect width="800" height="420" fill="#f8fbff"/>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 1L7 4 0 7Z" fill="#537897"/></marker>
+    <g id="branch">
+      <rect x="-104" y="92" width="208" height="62" rx="7" fill="white" stroke="#8caac6" stroke-width="2"/>
+      <path d="M0 154v31M0 241v40" stroke="#537897" stroke-width="2" marker-end="url(#arrow)"/>
+      <rect x="-104" y="185" width="208" height="56" rx="7" fill="#e1edf8"/>
+      <text y="221" font-size="22" fill="#254c71">Self-attention</text>
+    </g>
+  </defs>
+  <use href="#branch" x="146"/><use href="#branch" x="400"/><use href="#branch" x="654"/>
+  <g font-size="21" font-family="monospace" fill="#315b85">
+    <text x="146" y="64">Speech</text><text x="400" y="64">Face crops</text><text x="654" y="64">Transcript</text>
+  </g>
+  <g font-size="25" font-weight="bold" fill="#183956">
+    <text x="146" y="132">WavLM-Large</text><text x="400" y="132">ViT</text><text x="654" y="132">KoBERT</text>
+  </g>
+  <rect x="42" y="282" width="716" height="58" rx="7" fill="#315b85"/>
+  <text x="400" y="319" font-size="24" fill="white">Statistical pooling → Emotion classifier</text>
+  <text x="400" y="386" font-size="22" fill="#315b85">Happy · Angry · Sad · Neutral · Fear · Surprise</text>
+</svg>

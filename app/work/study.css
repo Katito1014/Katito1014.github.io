@@ -1,0 +1,123 @@
+.study {
+  max-width: none;
+  margin: 44px 0 0;
+  overflow-wrap: anywhere;
+}
+.study .crumb { font-size: 14px; color: var(--muted); word-spacing: .25em }
+.study a:hover { text-decoration: underline; text-underline-offset: 4px }
+.study h1 { max-width: 910px; text-wrap: balance; margin: 44px 0 20px }
+.study p { max-width: 65ch; margin: 12px 0 0; line-height: 1.75; font-size: 17px }
+.study .lead { font-size: clamp(18px, 2vw, 22px); max-width: 62ch; line-height: 1.55 }
+.study dl { display: grid; gap: 24px; grid-template-columns: repeat(2,minmax(0,1fr)) }
+.study .facts {
+  grid-template-columns: 1.2fr 1fr 1fr 1.5fr;
+  margin-top: 42px;
+  padding: 26px 0;
+  border-block: 1px solid var(--line);
+}
+.study dt { font: 12px Mono, monospace; text-transform: uppercase; letter-spacing: .08em; color: var(--blue) }
+.study dd { margin-top: 9px }
+.study .reading { display: grid; grid-template-columns: minmax(190px, 23%) minmax(0, 1fr); column-gap: 4%; padding: 54px 0 }
+.study .study-toc { display: block; position: sticky; top: 36px; align-self: start; font-size: 14px }
+.study .study-toc div { margin: 6px 0 18px }
+.study .study-toc a { display: block; padding: 7px 0 7px 16px; border-left: 1px solid var(--line); color: var(--ink) }
+.study .study-toc a:hover { color: var(--blue); border-color: currentColor; text-decoration: none }
+.study section { scroll-margin-top: 32px }
+.study section + section { border-top: 1px solid var(--line); padding-top: 40px; margin-top: 40px }
+.study h2 { margin: 0 0 18px; font-size: clamp(26px,3vw,32px) }
+.study h3 { font-size: 21px; letter-spacing: -.02em }
+.study blockquote { max-width: 55ch; font-size: 21px; border-left: 2px solid var(--blue); padding-left: 22px; margin-top: 26px }
+.study ol { list-style: decimal; padding-left: 24px }
+.study li { padding-left: 8px; margin-bottom: 18px }
+.study li::marker { color: var(--blue); font-family: Mono,monospace }
+.study figure, .study .placeholder { margin: 28px 0 }
+.study .placeholder {
+  display: grid;
+  place-items: center;
+  min-height: 180px;
+  background: var(--grid);
+  color: var(--blue);
+  border: 1px dashed var(--blue);
+  font: 13px Mono,monospace;
+}
+.study .zoom, .study img { width: 100%; height: auto; cursor: zoom-in }
+.study dialog { margin: auto; padding: 18px; width: min(96vw,1500px); background: var(--paper); color: var(--ink) }
+.study dialog::backdrop { background: #000b }
+.study dialog button { display: block; margin: 0 0 14px auto }
+.study dialog img { max-height: 74dvh; object-fit: contain; cursor: auto }
+.study figcaption { margin-top: 10px; font-size: 14px; color: var(--blue) }
+.study .equation { overflow-x: auto; white-space: pre; font: 22px math, serif; text-align: center; padding: 24px; background: var(--paper) }
+.study .kpi { font-size: 34px; font-weight: 550 }
+.study small { font-size: 14px }
+.study table { width: 100%; text-align: left; font-size: 15px; font-variant-numeric: tabular-nums }
+.study :is(th,td) { padding: 12px 6px; border-bottom: 1px solid var(--line) }
+.study td:last-child { width: 35% }
+.study .track { background: var(--line); margin-top: 6px }
+.study .track div { height: 6px }
+.study .pager { display: grid; grid-template-columns: 1fr 1fr; padding: 34px 0; border-top: 1px solid var(--line); align-items: center }
+.study .pager span { display: block; margin-bottom: 8px }
+.study .pager a:last-child { text-align: right }
+@media(max-width: 850px) {
+  .study { margin-top: 28px }
+  .study h1 { margin-top: 30px }
+  .study .facts { grid-template-columns: repeat(2,minmax(0,1fr)); font-size: 14px }
+  .study .reading { display: block; padding: 34px 0 }
+  .study .study-toc { position: static; margin-bottom: 36px; display: grid; grid-template-columns: 1fr 1fr; gap: 0 10px }
+  .study .study-toc div { grid-column: 1/-1 }
+  .study .study-toc a { padding-left: 0; border: none }
+  .study .pager { grid-template-columns: 1fr 1fr; gap: 24px; font-size: 14px; align-items: start }
+  .study .pager a[href="/"] { grid-column: 1/-1; grid-row: 2; text-align: center }
+}
+.study .methods li { margin-top: 32px }
+.study .pairwise, .study .gains {
+  background: var(--paper);
+  border-block: 1px solid var(--line);
+  padding: clamp(14px, 3vw, 32px);
+}
+.study .pairwise svg { width: min(100%, 520px); margin: 16px auto; text-anchor: middle }
+.study .gains > div:not(.case-frame) {
+  display: grid;
+  grid-template-columns: 7ch 1fr 9ch;
+  align-items: center;
+  gap: 14px;
+  font: 500 clamp(12px, 1.5vw, 16px) Mono, monospace;
+  margin: 24px 0;
+}
+.study .gains .track { margin: 0; background: var(--grid) }
+.study .gains .track div { height: 14px; background: var(--blue) }
+.study .gains span:last-child { text-align: right; color: var(--blue); white-space: nowrap }
+.study .pending { display: block }
+.study .pending div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border-bottom: 1px dashed var(--line);
+  padding: 12px 0;
+}
+.study .pending dd { margin: 0; font-size: 14px; color: var(--muted) }
+.study .pending dt { text-transform: none; font: 16px Geist, sans-serif; color: var(--ink); letter-spacing: normal }
+.study .ablation caption { text-align: left; margin: 16px 0 8px; color: var(--blue) }
+.study .ablation :is(td, th:not(:first-child)) { width: 25%; text-align: right; white-space: nowrap }
+.study .ablation tbody th { font-weight: 400 }
+.study .ablation tbody tr:last-child { color: var(--blue); background: var(--grid); font-weight: 600 }
+.study .example-result dl { grid-template-columns: repeat(3, 1fr); gap: 10px; border-top: 1px solid var(--line); padding: 20px 0 10px }
+@media(max-width: 520px) {
+  .study .ablation table { font-size: 13px }
+  .study .example-result dt { font-size: 10px; letter-spacing: 0 }
+}
+
+.study .source { display: block; margin-top: 6px; color: var(--muted) }
+.study .source a { text-decoration: underline; text-underline-offset: 3px }
+.study .case-frame { display: grid; grid-template-columns: min(34%, 200px) 1fr; align-items: center; gap: 24px; margin-top: 22px }
+.study .case-frame img { cursor: auto; border-radius: 4px; max-width: 220px }
+.study .case-frame p { font-size: 16px; margin-top: 8px; line-height: 1.55 }
+@media(max-width: 580px) {
+  .study .case-frame { grid-template-columns: 1fr; gap: 16px }
+  .study .case-frame img { justify-self: center }
+}
+.study .benchmark table { margin-top: 12px; font-size: clamp(13px, 2vw, 16px) }
+.study .benchmark tbody th { font-weight: 400 }
+.study .benchmark :is(td, th:not(:first-child)) { text-align: right; width: 28% }
+.study .benchmark tbody tr:last-child { background: var(--grid); color: var(--blue) }
+.study .benchmark tbody tr:last-child td { font-weight: 600 }
